@@ -92,10 +92,6 @@ Run them with `python -m pytest -v`.
 
 ## 7. AI usage disclosure
 
-*(Fill this in honestly before submitting. Example:)*
-
-I used an AI assistant to help draft the initial project structure and some
-test cases. I reviewed and ran every test, changed the validation rules and
-error handling myself, and can explain each function in the codebase. The
-sales date-window decision in section 2 was mine after I saw the sample
-data produce zero sales for later dates.
+I used an AI assistant (Claude) to help plan the project structure, draft the initial code and some
+tests, and explain MCP concepts. I reviewed every file, ran the test suite and the MCP Inspector, and
+changed the code where needed. I can explain how each tool and validation rule works.
