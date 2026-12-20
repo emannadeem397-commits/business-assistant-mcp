@@ -1,0 +1,34 @@
+{
+  "products": [
+    {"sku": "SKU-1001", "name": "Ceramic Coffee Mug 350ml", "category": "Kitchen", "unit_price": 4.50, "stock": 42, "reorder_level": 10},
+    {"sku": "SKU-1002", "name": "Bamboo Cutting Board", "category": "Kitchen", "unit_price": 18.00, "stock": 3, "reorder_level": 5},
+    {"sku": "SKU-1003", "name": "Stainless Steel Water Bottle", "category": "Drinkware", "unit_price": 12.99, "stock": 0, "reorder_level": 8},
+    {"sku": "SKU-1004", "name": "Insulated Travel Tumbler", "category": "Drinkware", "unit_price": 22.50, "stock": 15, "reorder_level": 6},
+    {"sku": "SKU-1005", "name": "Cotton Tote Bag", "category": "Bags", "unit_price": 7.25, "stock": 60, "reorder_level": 15},
+    {"sku": "SKU-1006", "name": "Leather Wallet", "category": "Accessories", "unit_price": 35.00, "stock": 4, "reorder_level": 5},
+    {"sku": "SKU-1007", "name": "Wool Scarf Grey", "category": "Clothing", "unit_price": 27.00, "stock": 9, "reorder_level": 4},
+    {"sku": "SKU-1008", "name": "Desk Organizer Set", "category": "Office", "unit_price": 15.75, "stock": 2, "reorder_level": 3},
+    {"sku": "SKU-1009", "name": "Gel Pen Pack (12)", "category": "Office", "unit_price": 6.40, "stock": 110, "reorder_level": 20},
+    {"sku": "SKU-1010", "name": "Scented Candle Vanilla", "category": "Home", "unit_price": 11.00, "stock": 0, "reorder_level": 6},
+    {"sku": "SKU-1011", "name": "Throw Pillow Linen", "category": "Home", "unit_price": 19.99, "stock": 7, "reorder_level": 4},
+    {"sku": "SKU-1012", "name": "Canvas Backpack", "category": "Bags", "unit_price": 46.00, "stock": 12, "reorder_level": 5}
+  ],
+  "sales": [
+    {"sku": "SKU-1001", "quantity": 4, "unit_price": 4.50, "date": "2026-12-01"},
+    {"sku": "SKU-1002", "quantity": 2, "unit_price": 18.00, "date": "2026-12-02"},
+    {"sku": "SKU-1005", "quantity": 6, "unit_price": 7.25, "date": "2026-12-03"},
+    {"sku": "SKU-1003", "quantity": 5, "unit_price": 12.99, "date": "2026-12-04"},
+    {"sku": "SKU-1012", "quantity": 1, "unit_price": 46.00, "date": "2026-12-05"},
+    {"sku": "SKU-1009", "quantity": 3, "unit_price": 6.40, "date": "2026-12-06"},
+    {"sku": "SKU-1004", "quantity": 2, "unit_price": 22.50, "date": "2026-12-08"},
+    {"sku": "SKU-1010", "quantity": 4, "unit_price": 11.00, "date": "2026-12-09"},
+    {"sku": "SKU-1006", "quantity": 1, "unit_price": 35.00, "date": "2026-12-10"},
+    {"sku": "SKU-1001", "quantity": 6, "unit_price": 4.50, "date": "2026-12-12"},
+    {"sku": "SKU-1007", "quantity": 2, "unit_price": 27.00, "date": "2026-12-13"},
+    {"sku": "SKU-1011", "quantity": 1, "unit_price": 19.99, "date": "2026-12-15"},
+    {"sku": "SKU-1005", "quantity": 4, "unit_price": 7.25, "date": "2026-12-16"},
+    {"sku": "SKU-1002", "quantity": 1, "unit_price": 18.00, "date": "2026-12-17"},
+    {"sku": "SKU-1012", "quantity": 2, "unit_price": 46.00, "date": "2026-12-18"},
+    {"sku": "SKU-1009", "quantity": 5, "unit_price": 6.40, "date": "2026-12-19"}
+  ]
+}
